@@ -1,0 +1,18 @@
+data:
+  path: "data/synthetic_fb_ads_data.csv"
+  sample_size: 100
+
+thresholds:
+  low_ctr: 0.012  # 1.2%
+  roas_drop_significant: 0.2
+  confidence_min: 0.7
+
+llm:
+  # Using the requested model (ensure you have access, otherwise swap to gemini-1.5-flash)
+  model: "gemini-2.5-flash" 
+  temperature: 0.2
+  max_output_tokens: 2048
+
+logging:
+  level: "INFO"
+  path: "logs/agent_ops.json"
