@@ -1,4 +1,4 @@
-# Kasparro Agentic Facebook Analyst
+# Agentic Facebook Analyst
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![Gemini](https://img.shields.io/badge/AI-Google%20Gemini-orange)
 
